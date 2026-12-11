@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Настройки тренировки"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Операции:"
+        android:textSize="18sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="24dp">
+        <CheckBox android:id="@+id/cbAdd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+"/>
+        <CheckBox android:id="@+id/cbSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-"/>
+        <CheckBox android:id="@+id/cbMul" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*"/>
+        <CheckBox android:id="@+id/cbDiv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnModeSprint"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Спринт 60 секунд" />
+
+    <Button
+        android:id="@+id/btnModeNoError"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:text="Без ошибок" />
+
+    <Button
+        android:id="@+id/btnModeFree"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:text="Свободная тренировка" />
+
+    <Button
+        android:id="@+id/btnBackFromMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Назад" />
+</LinearLayout>
